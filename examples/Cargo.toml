@@ -1,0 +1,34 @@
+[package]
+name = "examples"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+default = ["v8"]
+v8 = ["gada/default"]
+quickjs = ["gada/quickjs"]
+
+[[example]]
+name = "hello"
+path = "hello.rs"
+
+[[example]]
+name = "eval"
+path = "eval.rs"
+
+[[example]]
+name = "cycle"
+path = "cycle.rs"
+
+[[example]]
+name = "stage1"
+path = "stage1.rs"
+
+[[example]]
+name = "stage3"
+path = "stage3.rs"
+
+[dependencies]
+gada = { path = "../gada", default-features = false }
+oxc = "=0.160.0"
